@@ -51,6 +51,26 @@ Explore my other projects here:
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
+## 🚀 My Projects
+
+| Project | Technology |
+|---|---|
+| Mini Vote Eligibility Predictor | HTML |
+| Mini Loan Eligibility Predictor | HTML |
+| Own Portfolio Site | HTML |
+| Music Player | HTML |
+| Calculator | HTML |
+| Appointment Booking System | HTML |
+| Real-Time Communication | HTML |
+| Project Management Tool | HTML |
+| Skill Builder | HTML |
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/Prema160707
+- LinkedIn: https://www.linkedin.com/in/prema-murugan-85a510399/
+- Email: Your email address
+
 ### 🎨 Design Tools
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
