@@ -70,12 +70,7 @@ Explore my other projects here:
 | Real-Time Communication | HTML |
 | Project Management Tool | HTML |
 | Skill Builder | HTML |
----
-## 📫 Connect With Me
 
-- GitHub: https://github.com/Prema160707
-- LinkedIn: https://www.linkedin.com/in/prema-murugan-85a510399/
-- Email: Your email address
 ---
 ### 🎨 Design Tools
 ---
