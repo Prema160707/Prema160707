@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi there, I'm Prema M 👋
 
-<!--
-**Prema160707/Prema160707** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | Web Development Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm passionate about learning new technologies, developing creative solutions, and building useful projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👩‍💻 About Me
+
+- 🌱 Interested in Software Development and Web Technologies.
+- 💻 Exploring HTML and CSS.
+- 🚀 Building practical projects to improve my technical skills.
+- 🎯 Focused on continuous learning and problem-solving.
+- 🤝 Open to learning opportunities and collaborations.
+
+---
+
+## 🛠️ Technical Skills
+
+- HTML
+- CSS
+- Web Development
+- Git & GitHub
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Real-Time Communication
+A project focused on real-time communication.
+
+### 2. Project Management Tool
+A project focused on organizing and managing tasks.
+
+### 3. Skill Builder
+A project focused on skill development.
+
+Explore my other projects here:
+
+[View All My Repositories](https://github.com/Prema160707?tab=repositories)
+
+---
+
+## 📊 GitHub Profile
+
+[![GitHub Profile](https://img.shields.io/badge/GitHub-Prema160707-black?logo=github)](https://github.com/Prema160707)
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: [Prema160707](https://github.com/Prema160707)
+
+---
+
+⭐ Thanks for visiting my profile!
+
+*Always learning, always building.*
