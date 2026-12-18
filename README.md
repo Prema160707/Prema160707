@@ -1,4 +1,4 @@
-# Hi there, I'm Prema M 👋
+# Hi there, I'm Prema Murugan 👋
 
 ### Aspiring Software Developer | Web Development Enthusiast
 
